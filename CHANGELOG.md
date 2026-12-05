@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.1](https://github.com/trypanic/go-sdk/compare/v2.0.0...v2.0.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump the go-minor-patch group across 1 directory with 6 updates ([c81f889](https://github.com/trypanic/go-sdk/commit/c81f889adc8e9822b84bab8457f394e26b0cb623))
+* **deps:** bump the go-minor-patch group across 1 directory with 6 updates ([9f0de16](https://github.com/trypanic/go-sdk/commit/9f0de160bb1ad2ed28c1cb557cc15c721e23a932))
+
 ## [2.0.0](https://github.com/trypanic/go-sdk/compare/v1.0.1...v2.0.0) (2026-11-04)
 
 
